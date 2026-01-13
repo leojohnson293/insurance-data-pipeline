@@ -1,0 +1,7 @@
+product_code,product_name,line_of_business,base_premium
+MOTOR_STD,Motor Standard,Motor,420.0
+MOTOR_PREM,Motor Premium,Motor,620.0
+HOME_STD,Home Standard,Home,260.0
+HOME_PREM,Home Premium,Home,380.0
+TRAVEL,Travel,Travel,95.0
+PET,Pet,Pet,180.0

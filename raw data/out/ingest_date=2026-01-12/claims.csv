@@ -1,0 +1,4 @@
+claim_id,policy_id,customer_id,claim_type_code,incident_date,reported_date,claim_status,reserve_amount,payout_amount,claim_amount,fraud_hint_score,loss_cause,created_at,updated_at
+CL00000792,P00003839,C00001049,HOME_WATER,2026-01-08,2026-01-12,Open,2388.94,0.0,2890.95,78,Fire,2026-01-11 05:00:00,2026-01-12 05:00:00
+CL00000262,P00001237,C00001602,TRAVEL_MED,2026-01-10,2026-01-12,Closed,944.36,1037.21,1455.24,67,Other,2026-01-07 16:00:00,2026-01-12 16:00:00
+CL00000192,P00000865,C00000365,TRAVEL_MED,2025-12-15,2026-01-12,Open,6482.11,0.0,7912.77,44,Other,2026-01-11 08:00:00,2026-01-12 08:00:00

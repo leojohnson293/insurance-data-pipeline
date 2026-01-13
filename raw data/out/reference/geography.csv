@@ -1,0 +1,12 @@
+postcode_prefix,region,risk_multiplier
+AB,Scotland,1.05
+BS,South West,1.0
+B,West Midlands,1.1
+E,East of England,1.02
+G,Scotland,1.08
+L,North West,1.12
+M,North West,1.1
+N,London,1.18
+SW,London,1.22
+SE,South East,1.06
+S,Yorkshire,1.08

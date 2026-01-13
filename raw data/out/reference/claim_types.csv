@@ -1,0 +1,7 @@
+claim_type_code,claim_type_name,severity_band
+MOTOR_COLL,Motor Collision,Med
+MOTOR_THEFT,Motor Theft,Med
+HOME_WATER,Home Water Damage,Med
+HOME_FIRE,Home Fire,High
+TRAVEL_MED,Travel Medical,Med
+PET_VET,Pet Vet,Low
